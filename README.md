@@ -1,10 +1,10 @@
 # Hey 👋, I'm Saad Hassan
 
-A cybersecurity graduate exploring the depths of offensive security. I'm focused on Penetration Testing, Web & API Security, and Active Directory attacks — with hands-on experience testing banking and financial infrastructure.
+A cybersecurity graduate exploring the depths of offensive security. I'm focused on Penetration Testing, Web & API Security, Digital Forensics, and Malware Analysis — with hands-on experience testing banking and financial infrastructure.
 
 - 👨‍💻 All of my projects are available [here](https://github.com/saadhassan77?tab=repositories)
 - 🏆 Top 25 in Pakistan on [HackTheBox](https://app.hackthebox.com/profile/middlebro77) (middlebro77)
-- 💬 Ask me about Web & API Penetration Testing, Active Directory Attacks, or Vulnerability Assessment
+- 💬 Ask me about Web & API Penetration Testing, Active Directory Attacks, Digital Forensics, or Malware Analysis
 
 **Connect with me:**
 saadmoizhassan66@gmail.com
@@ -18,8 +18,35 @@ saadmoizhassan66@gmail.com
 ![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Pentesting & Recon:**
+
 ![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=for-the-badge)
+![OWASP ZAP](https://img.shields.io/badge/-OWASP%20ZAP-FF6600?style=for-the-badge)
 ![Metasploit](https://img.shields.io/badge/-Metasploit-2596CD?style=for-the-badge)
+![Nmap](https://img.shields.io/badge/-Nmap-000000?style=for-the-badge)
+![Nikto](https://img.shields.io/badge/-Nikto-333333?style=for-the-badge)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Forensics & Malware Analysis:**
+
 ![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Ghidra](https://img.shields.io/badge/-Ghidra-6E4C13?style=for-the-badge)
+![IDA](https://img.shields.io/badge/-IDA-4B0082?style=for-the-badge)
+![Volatility](https://img.shields.io/badge/-Volatility-333333?style=for-the-badge)
+![FTK Imager](https://img.shields.io/badge/-FTK%20Imager-005A9C?style=for-the-badge)
+
+**DevOps & Platforms:**
+
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Frameworks:**
+
+`OWASP Top 10` · `OWASP API Security Top 10` · `NIST` · `CIS Benchmarks`
