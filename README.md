@@ -3,7 +3,7 @@
 A cybersecurity graduate exploring the depths of offensive security. I'm focused on Penetration Testing, Web & API Security, Digital Forensics, and Malware Analysis — with hands-on experience testing banking and financial infrastructure.
 
 - 👨‍💻 All of my projects are available [here](https://github.com/saadhassan77?tab=repositories)
-- 🏆 Top 25 in Pakistan on [HackTheBox](https://app.hackthebox.com/profile/middlebro77) (middlebro77)
+- 🏆 Top 25 in Pakistan on [HackTheBox](https://profile.hackthebox.com/profile/019dd9e2-2d7a-71cd-ac1a-2f51d468c359) (middlebro77)
 - 💬 Ask me about Web & API Penetration Testing, Active Directory Attacks, Digital Forensics, or Malware Analysis
 
 **Connect with me:**
