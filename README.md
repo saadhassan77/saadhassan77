@@ -29,6 +29,7 @@ saadmoizhassan66@gmail.com
 ![Metasploit](https://img.shields.io/badge/-Metasploit-2596CD?style=for-the-badge)
 ![Nmap](https://img.shields.io/badge/-Nmap-000000?style=for-the-badge)
 ![Nikto](https://img.shields.io/badge/-Nikto-333333?style=for-the-badge)
+![Nuclei](https://img.shields.io/badge/-Nuclei-1B1B1B?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 **Forensics & Malware Analysis:**
@@ -46,6 +47,22 @@ saadmoizhassan66@gmail.com
 ![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Web & Backend Development:**
+
+![REST API](https://img.shields.io/badge/-REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/-ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Kestrel](https://img.shields.io/badge/-Kestrel%20Server-512BD4?style=for-the-badge)
+![MVC](https://img.shields.io/badge/-MVC-512BD4?style=for-the-badge)
+
+**Machine Learning:**
+
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 **Frameworks:**
 
