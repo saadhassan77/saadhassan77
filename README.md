@@ -31,6 +31,7 @@ saadmoizhassan66@gmail.com
 ![Nikto](https://img.shields.io/badge/-Nikto-333333?style=for-the-badge)
 ![Nuclei](https://img.shields.io/badge/-Nuclei-1B1B1B?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Hydra](https://img.shields.io/badge/bruteforce-hydra-red)
 
 **Forensics & Malware Analysis:**
 
