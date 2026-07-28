@@ -31,7 +31,11 @@ saadmoizhassan66@gmail.com
 ![Nikto](https://img.shields.io/badge/-Nikto-333333?style=for-the-badge)
 ![Nuclei](https://img.shields.io/badge/-Nuclei-1B1B1B?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Hydra](https://img.shields.io/badge/bruteforce-hydra-red)
+![Hydra](https://img.shields.io/badge/-Hydra-000000?style=for-the-badge)
+![ffuf](https://img.shields.io/badge/-ffuf-000000?style=for-the-badge)
+![John the Ripper](https://img.shields.io/badge/-John%20the%20Ripper-1A1A1A?style=for-the-badge)
+![Impacket](https://img.shields.io/badge/-Impacket-2E2E2E?style=for-the-badge)
+![BloodHound](https://img.shields.io/badge/-BloodHound-3C3C3C?style=for-the-badge)
 
 **Forensics & Malware Analysis:**
 
