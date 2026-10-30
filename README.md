@@ -6,9 +6,6 @@ A cybersecurity graduate exploring the depths of offensive security. I'm focused
 - 🏆 Top 25 in Pakistan on [HackTheBox](https://profile.hackthebox.com/profile/019dd9e2-2d7a-71cd-ac1a-2f51d468c359) (middlebro77)
 - 💬 Ask me about Web & API Penetration Testing, Active Directory Attacks, Digital Forensics, or Malware Analysis
 
-**Connect with me:**
-saadmoizhassan66@gmail.com
-
 ---
 
 ### 💻 Tech Stack:
